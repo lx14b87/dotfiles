@@ -18,6 +18,7 @@ gvfs-smb
 htop
 intel-media-driver
 intel-ucode
+less
 libpulse
 libva-intel-driver
 libvpl

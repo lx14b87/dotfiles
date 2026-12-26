@@ -9,4 +9,5 @@ dconf dump /org/cinnamon/ > cinnamon.dconf
 pacman -Qqen > pacotes.txt
 pacman -Qqem > pacotes-aur.txt || true
 
-cp ~/,bashrc bashrc
+cp ~/.bashrc bashrc
+cp ~/.config/starship.toml starship.toml
